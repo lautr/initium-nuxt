@@ -22,8 +22,8 @@ catalogs:
       specifier: 4.3.5
       version: 4.3.5
     '@vitejs/plugin-vue':
-      specifier: 6.0.10
-      version: 6.0.10
+      specifier: 6.1.2
+      version: 6.1.2
     storybook:
       specifier: 9.1.22
       version: 9.1.22
@@ -269,7 +269,7 @@ importers:
         version: 4.3.5(vite@7.3.8(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.31.3)(yaml@2.8.2))
       '@vitejs/plugin-vue':
         specifier: catalog:build
-        version: 6.0.10(vite@7.3.8(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.31.3)(yaml@2.8.2))(vue@3.5.48(typescript@5.9.3))
+        version: 6.1.2(vite@7.3.8(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.31.3)(yaml@2.8.2))(vue@3.5.48(typescript@5.9.3))
       '@vitest/browser':
         specifier: catalog:test
         version: 3.2.7(playwright@1.64.1)(vite@7.3.8(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.31.3)(yaml@2.8.2))(vitest@3.2.7)
@@ -1750,6 +1750,9 @@ packages:
   '@rolldown/pluginutils@1.0.1':
     resolution: {integrity: sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw==}
 
+  '@rolldown/pluginutils@1.1.2':
+    resolution: {integrity: sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==}
+
   '@rollup/plugin-alias@6.0.0':
     resolution: {integrity: sha512-tPCzJOtS7uuVZd+xPhoy5W4vThe6KWXNmsFCNktaAh5RTqcLiSfT4huPQIXkgJ6YCOjJHvecOAzQxLFhPxKr+g==}
     engines: {node: '>=20.19.0'}
@@ -2309,12 +2312,12 @@ packages:
       vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
       vue: ^3.2.25 || ^3.6.0-rc.10
 
-  '@vitejs/plugin-vue@6.0.8':
-    resolution: {integrity: sha512-0ZjgOg7oO6farnNGup7yvoM/YXZV84OZxHAwtflItNa/6zzQyVb5LNxyea3FEKEX2XlagIKzrlH7wwxkKgtiew==}
+  '@vitejs/plugin-vue@6.1.2':
+    resolution: {integrity: sha512-y8jggAgWIHNKA9/L15iEosqYrxIev4pj2akrYMfJ2VSLpLjRSJOakEj36g/QF1pxwN+I68B1PfayJ6kPREBdAA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
-      vue: ^3.2.25
+      vue: ^3.2.25 || ^3.6.0-rc.15
 
   '@vitest/browser@3.2.7':
     resolution: {integrity: sha512-gIzazUkbQfv6T1rJHOLhMMKQnplKAvvQ7QNGaFwI6oCsp4z2aSDZCojGpX3QX3+MYsvJdyy/8BRIYVEbAkMkEA==}
@@ -8168,7 +8171,7 @@ snapshots:
     dependencies:
       '@nuxt/kit': 3.21.11(magicast@0.3.5)
       '@rollup/plugin-replace': 6.0.3(rollup@4.60.3)
-      '@vitejs/plugin-vue': 6.0.8(vite@7.3.7(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.31.3)(yaml@2.8.2))(vue@3.5.42(typescript@5.9.3))
+      '@vitejs/plugin-vue': 6.0.10(vite@7.3.7(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.31.3)(yaml@2.8.2))(vue@3.5.42(typescript@5.9.3))
       '@vitejs/plugin-vue-jsx': 5.1.6(vite@7.3.7(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.31.3)(yaml@2.8.2))(vue@3.5.42(typescript@5.9.3))
       autoprefixer: 10.6.1(postcss@8.5.31)
       consola: 3.4.2
@@ -8532,6 +8535,8 @@ snapshots:
   '@poppinss/exception@1.2.2': {}
 
   '@rolldown/pluginutils@1.0.1': {}
+
+  '@rolldown/pluginutils@1.1.2': {}
 
   '@rollup/plugin-alias@6.0.0(rollup@4.60.3)':
     optionalDependencies:
@@ -9074,17 +9079,17 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@vitejs/plugin-vue@6.0.10(vite@7.3.8(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.31.3)(yaml@2.8.2))(vue@3.5.48(typescript@5.9.3))':
-    dependencies:
-      '@rolldown/pluginutils': 1.0.1
-      vite: 7.3.8(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.31.3)(yaml@2.8.2)
-      vue: 3.5.48(typescript@5.9.3)
-
-  '@vitejs/plugin-vue@6.0.8(vite@7.3.7(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.31.3)(yaml@2.8.2))(vue@3.5.42(typescript@5.9.3))':
+  '@vitejs/plugin-vue@6.0.10(vite@7.3.7(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.31.3)(yaml@2.8.2))(vue@3.5.42(typescript@5.9.3))':
     dependencies:
       '@rolldown/pluginutils': 1.0.1
       vite: 7.3.7(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.31.3)(yaml@2.8.2)
       vue: 3.5.42(typescript@5.9.3)
+
+  '@vitejs/plugin-vue@6.1.2(vite@7.3.8(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.31.3)(yaml@2.8.2))(vue@3.5.48(typescript@5.9.3))':
+    dependencies:
+      '@rolldown/pluginutils': 1.1.2
+      vite: 7.3.8(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.31.3)(yaml@2.8.2)
+      vue: 3.5.48(typescript@5.9.3)
 
   '@vitest/browser@3.2.7(playwright@1.64.1)(vite@7.3.8(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.31.3)(yaml@2.8.2))(vitest@3.2.7)':
     dependencies:
